@@ -1,0 +1,18 @@
+name: 配色或对比度异常
+description: 反馈生成的亮暗模式颜色矩阵、HTML 报告或 APCA/WCAG 对比度计算结果异常
+title: "[配色异常] "
+labels: ["bug", "color-math"]
+body:
+  - type: input
+    id: seed-hex
+    attributes:
+      label: 输入的主视觉 Hex 色号与参数
+      placeholder: "例如：--seed \"#007275\" --tint subtle"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述（亮色/暗色模式下哪里对比度不足或色彩打架）
+    validations:
+      required: true

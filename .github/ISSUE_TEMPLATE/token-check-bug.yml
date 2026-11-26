@@ -1,0 +1,17 @@
+name: 颜色检查脚本反馈
+description: 反馈 pnpm tokens:check 或 --scan 扫描源码时的误报或漏报
+title: "[检查器] "
+labels: ["bug", "linter"]
+body:
+  - type: textarea
+    id: command-and-output
+    attributes:
+      label: 运行命令与报错/扫描输出
+    validations:
+      required: true
+  - type: textarea
+    id: code-snippet
+    attributes:
+      label: 触发问题的 CSS / TSX 代码片段
+    validations:
+      required: false
