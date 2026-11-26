@@ -1,8 +1,13 @@
 ---
 name: seedtone
+slug: seedtone
+displayName: seedtone UI配色矩阵生成器
+version: 2.0.0
 description: 输入 1 个主视觉 Hex 色号，生成明暗双模式 UI 颜色矩阵、HTML 预览报告与 CSS/Tailwind 变量的 Skill + CLI。当用户要定配色方案、做暗黑模式、给 Vibe Coding 锁死颜色不写乱或检查代码对比度/硬编码 Hex 时使用；纯脚本计算（Primer + Leonardo + OKLCH + APCA/WCAG）。不用于品牌 Logo 或印刷 CMYK。
-metadata:
-  version: "2.0.0"
+summary: 输入 1 个 Hex 色号，生成明暗双模式 UI 颜色矩阵与 CSS/Tailwind 约束。
+tags: [配色, UI设计, Tailwind, OKLCH, DesignTokens]
+license: MIT
+homepage: https://shxuk.cn/lab
 ---
 
 # seedtone
